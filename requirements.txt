@@ -1,8 +1,11 @@
-certifi==2025.8.3
+# Security fixes applied:
+# - certifi upgraded to 2026.10.18 (fix: compromised emSign intermediate CA keys)
+# - urllib3 upgraded to 2.8.0 (fix: CVE-2026-97689 unbounded chunk-size line buffering)
+certifi==2026.10.18
 charset-normalizer==3.4.2
 idna==3.15
 python-dotenv==1.2.2
 PyYAML==6.0.2
 requests==2.33.0
 slack_sdk==3.36.0
-urllib3==2.7.0
+urllib3==2.8.0
